@@ -1,17 +1,23 @@
 # ImpAgent Next (Windows)
 
-Сборки ImpAgent Next для Windows выкладываются отдельным пре-релизом (основная ветка `main` и `Latest`-релиз для macOS не затрагиваются). Скачать выпуск `v0.9.0-win`:
-[Releases → v0.9.0-win](https://github.com/ilyabazhenov/imp-agent-next/releases/tag/v0.9.0-win).
+Сборки ImpAgent Next для Windows выкладываются отдельным пре-релизным каналом `win`
+(`vX.Y.Z-win.N`), не затрагивая ветку `main` и `Latest`-релиз для macOS. Скачать последний
+выпуск `v0.9.1-win.1`:
+[Releases → v0.9.1-win.1](https://github.com/ilyabazhenov/imp-agent-next/releases/tag/v0.9.1-win.1).
 
 ## Установка
 
-**Windows.** Скачайте `ImpAgent-Next-0.9.0-x64-setup.exe` (Intel и AMD — почти все ПК) или
-`ImpAgent-Next-0.9.0-arm64-setup.exe` (ноутбуки на Snapdragon; архитектуру можно посмотреть
-в «Параметры → Система → О системе», строка «Тип системы»).
+**Windows.** Скачайте `ImpAgent-Next-0.9.1-win.1-x64-setup.exe` (Intel и AMD — почти все ПК)
+или `ImpAgent-Next-0.9.1-win.1-arm64-setup.exe` (ноутбуки на Snapdragon; архитектуру можно
+посмотреть в «Параметры → Система → О системе», строка «Тип системы»).
 
 Установщик не подписан, поэтому SmartScreen покажет синее окно «Windows защитила ваш компьютер» —
 нажмите «Подробнее», затем «Выполнить в любом случае». Права администратора не нужны, установка
 идёт в профиль пользователя.
+
+**Автообновления.** Начиная с версии `0.9.1-win.1` приложение само проверяет канал `win`,
+скачивает новые Windows-выпуски и ставит их перезапуском. (С более ранней `0.9.0-win` перейти
+на `0.9.1-win.1` нужно один раз вручную.)
 
 **Распознавание речи.** На чистой Windows для работы локального ONNX-движка (`onnxruntime-node`)
 требуется Microsoft Visual C++ Redistributable (`vcruntime140.dll`, `msvcp140.dll`,
